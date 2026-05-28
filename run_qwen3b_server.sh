@@ -15,6 +15,6 @@ python -m llama_cpp.server \
   --model "$MODEL" \
   --host 0.0.0.0 \
   --port 8000 \
-  --n_ctx 4096 \
+  --n_ctx 8192 \
   --n_batch 256 \
   --n_threads 2
