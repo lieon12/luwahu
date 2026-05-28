@@ -1,0 +1,6 @@
+models/
+.env
+.env.local
+.env.brain
+__pycache__/
+*.pyc
